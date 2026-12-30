@@ -176,3 +176,12 @@ These are drafts only; no upstream issue was filed:
 - **U3 — rusty-kaspa/TN10 disk documentation:** document pruning-window storage and transient space requirements, including the additional `--utxoindex` footprint.
 
 Details and reproduction helpers are in `upstream-issues/README.md`, `scripts/`, and `patches/`.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
